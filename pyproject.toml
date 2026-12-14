@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "angya-photo-sync"
+version = "0.1.0"
+description = "Privacy-first CLI pipeline to strip EXIF/GPS, deduplicate, export WebP pairs, and sync travel photos to Cloudflare R2 and japan-angya-map."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Saigyouji UUZ" }
+]
+keywords = ["travel", "photography", "exif", "privacy", "webp", "cloudflare-r2", "japan"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+]
+dependencies = [
+  "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+heic = ["pillow-heif>=0.16.0"]
+
+[project.scripts]
+angya-photo-sync = "angya_photo_sync.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Sai-yuyuko/angya-photo-sync"
+Repository = "https://github.com/Sai-yuyuko/angya-photo-sync"
+Issues = "https://github.com/Sai-yuyuko/angya-photo-sync/issues"
+
+[tool.setuptools.packages.find]
+include = ["angya_photo_sync*"]
