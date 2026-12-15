@@ -111,6 +111,7 @@ python -m unittest discover -s tests -v
 
 ## Related Projects
 
+- **[Technical Write-up (`ARTICLE.md`)](ARTICLE.md)** — *Building a Privacy-Conscious Travel Photo Pipeline with Cloudflare R2* (architecture, RIFF metadata verification, and real storage/performance numbers).
 - [japan-angya-map](https://github.com/Sai-yuyuko/japan-angya-map) — Open-source interactive SVG map template for tracking Japan's 47 prefectures.
 - [saigyouji.me](https://saigyouji.me/travel.html) — Live production gallery powered by this pipeline and Cloudflare R2.
 
